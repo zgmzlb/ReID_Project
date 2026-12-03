@@ -2,7 +2,6 @@
 Market-1501/
 *.zip
 
-.gitignore
 
 # Local outputs
 results*.csv
