@@ -1,0 +1,8 @@
+# Market-1501 data and archives (download locally; do not commit)
+Market-1501/
+*.zip
+
+# Local outputs
+results*.csv
+summary.csv
+__pycache__/
